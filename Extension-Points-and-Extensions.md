@@ -1,5 +1,3 @@
-! Extension Points and Extensions
-
 A typical Mono.Addins based application is composed of:
 * A **host application** (or **add-in host**), which defines several **extension points**.
 * Several **add-ins**, which extend extension points defined by a host.

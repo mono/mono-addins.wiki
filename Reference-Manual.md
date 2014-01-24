@@ -18,14 +18,14 @@ If you are interested only in learning what Mono.Addins is about, the [[Programm
 
 **[[Custom Extension Node Types]]**
 * [[Custom extension node implementation|Custom Extension Node Types#wiki-custom-extension-node-implementation]]
-* [[Extension node deserialization|Custom Extension Node Types#Extension node deserialization]]
-* [[Getting add-in types, files and resources|Custom Extension Node Types#Getting add-in types, files and resources]]
-* [[Working with add-in files|Custom Extension Node Types#Working with add-in files]]
-* [[The private data directory|Custom Extension Node Types#The private data directory]]
-* [[Default node name and description|Custom Extension Node Types#Default node name and description]]
-* [[Handling children|Custom Extension Node Types#Handling children]]
-* [[Localizable extension nodes|Custom Extension Node Types#Localizable extension nodes]]
-* [[Controlling add-in loading|Custom Extension Node Types#Controlling add-in loading]]
+* [[Extension node deserialization|Custom Extension Node Types#wiki-extension-node-deserialization]]
+* [[Getting add-in types, files and resources|Custom Extension Node Types#wiki-getting-add-in-types-files-and-resources]]
+* [[Working with add-in files|Custom Extension Node Types#wiki-working-with-add-in-files]]
+* [[The private data directory|Custom Extension Node Types#wiki-the-private-data-directory]]
+* [[Default node name and description|Custom Extension Node Types#wiki-default-node-name-and-description]]
+* [[Handling children|Custom Extension Node Types#wiki-handling-children]]
+* [[Localizable extension nodes|Custom Extension Node Types#wiki-localizable-extension-nodes]]
+* [[Controlling add-in loading|Custom Extension Node Types#wiki-controlling-add-in-loading]]
 
 **[[Localization of Add-ins]]**
 * [[Localization with gettext|Localization of Add-ins#Localization with gettext]]

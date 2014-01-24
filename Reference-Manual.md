@@ -37,7 +37,7 @@ If you are interested only in learning what Mono.Addins is about, the [[Programm
 **[[Handling Add-ins at Run-time]]**
 * [[Initialization of the add-in manager|Handling Add-ins at Run-time#wiki-initialization-of-the-add-in-manager]]
 * [[Querying Extension Points|Handling Add-ins at Run-time#wiki-querying-extension-points]]
-* [[Querying Type-bound Extension Points|wiki-querying-type-bound-extension-points]]
+* [[Querying Type-bound Extension Points|Handling Add-ins at Run-time#wiki-querying-type-bound-extension-points]]
 * [[Extension Object Lifetime|Handling Add-ins at Run-time#wiki-extension-object-lifetime]]
 * [[Extension Events|Handling Add-ins at Run-time#wiki-extension-events]]
 

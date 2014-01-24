@@ -1,4 +1,3 @@
-
 This document provides a detailed description of all features of Mono.Addins.
 If you are interested only in learning what Mono.Addins is about, the [[Programming Guide]] may be a more appropriate document.
 
@@ -18,7 +17,7 @@ If you are interested only in learning what Mono.Addins is about, the [[Programm
 * [[Optional Modules]]
 
 **[[Custom Extension Node Types]]**
-* [[Custom extension node implementation|Custom Extension Node Types#Custom extension node implementation]]
+* [[Custom extension node implementation|Custom Extension Node Types#wiki-custom-extension-node-implementation]]
 * [[Extension node deserialization|Custom Extension Node Types#Extension node deserialization]]
 * [[Getting add-in types, files and resources|Custom Extension Node Types#Getting add-in types, files and resources]]
 * [[Working with add-in files|Custom Extension Node Types#Working with add-in files]]

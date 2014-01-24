@@ -1,5 +1,4 @@
 
-
 Mono.Addins has some basic support for creating add-ins localized to different languages. It provides:
 
 * 3 types of localizers: ''gettext'', string resources and string table, but it is possible to use custom localizers by implementing the IAddinLocalizerFactory interface.
@@ -50,6 +49,7 @@ The **StringResource** localizer type can be used to localize an add-in using st
 ```
 
 No additional attributes are required. Satellite resource assemblies just need to follow the standard .NET name and location conventions (see [[http://msdn2.microsoft.com/en-us/library/21a15yht.aspx Creating Satellite Assemblies]] in MSDN).
+
 ### Localization with String Table
 
 The **StringTable** localizer type can be used for add-ins with very basic localization needs. Translated strings are specified in a table embedded in the add-in manifest. For example:
@@ -79,6 +79,7 @@ Where:
 * **/Addin/Localizer/Msg**: Defines a new message translation.
 * **/Addin/Localizer/Msg/@id**: Identifier of the message.
 * **/Addin/Localizer/Msg/@str**: Translation of the message.
+
 ### Custom Localizers
 
 Custom localizers can be provided by implementing the IAddinLocalizerFactory interface. For example:

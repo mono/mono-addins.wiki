@@ -1,5 +1,3 @@
-! Data Files and Resources
-
 ## Extension Data in Resources
 
 In the previous section we've seen how to use an extension point for registering extension data. Using attribute/value pairs is useful for simple metadata, but it may not be enough for more complex data. For example, let's say we are implementing a text editor and we want to allow add-ins to provide their own document templates. Each template will have a name, an icon and a text document with the template text. This extension point could be declared like this:

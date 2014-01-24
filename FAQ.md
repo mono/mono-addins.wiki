@@ -86,7 +86,7 @@ By default, Mono.Addins looks for add-ins in the following locations:
 
 #### Is it possible to specify a list of folders where to look for add-ins?
 
-Yes. In any of the default add-in folders (see previous question) you can place a file with the extension .addins, and with the contents described [[here|Add-in Discovery#Add-in folders]]. In this file you can specify other folders (relative or absolute) to be included in the search for add-ins.
+Yes. In any of the default add-in folders (see previous question) you can place a file with the extension .addins, and with the contents described [[here|Add-in Discovery#wiki-add-in-folders]]. In this file you can specify other folders (relative or absolute) to be included in the search for add-ins.
 
 #### Does Mono.Addins scan all add-ins every time I start the application?
 

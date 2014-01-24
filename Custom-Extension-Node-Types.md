@@ -1,4 +1,3 @@
-
 Every extension point has to declare the type of extension node that it accepts. Add-ins can register new extension nodes to that extension point. At run-time, extension nodes are represented by instances of the class **Mono.Addins.ExtensionNode** or instances of a subclass of it. Hosts can query extension points and get instances of ExtensionNode to extract whatever extension information is needed from them.
 
 Mono.Addins provides the class TypeExtensionNode, a type of extension node which covers a very common extension scenario: the host defines an interface (or type), and the add-in has to implement it. At run-time TypeExtensionNode represents a type registered by an add-in, and a host can create instances out of it.
@@ -110,6 +109,7 @@ As seen in the previous examples, the object returned by the ExtensionNode.Addin
 * **GetResource (string name)**: returns a resource embedded in any of the assemblies included in the add-in.
 * **GetType (string name)**: returns a type implemented in any of the assemblies included in the add-in, or in any of the add-ins on which this add-in depends.
 * **GetFilePath (string name)**: Returns a path to a file which has been deployed together with the add-in.
+
 ### Working with add-in files
 
 It is possible to distribute files together with the add-in, and access those files from extension nodes. To distribute a file with an add-in, the file has to be declared in the **Runtime** section. For example, let's say we improve FileTemplateNode, so it can get the template not only from resources, but also from files distributed together with the add-in. An add-in declaration might look like this:

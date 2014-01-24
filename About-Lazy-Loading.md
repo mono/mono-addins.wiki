@@ -1,5 +1,3 @@
-! About Lazy Loading
-
 Mono.Addins is designed to be fast, efficient in memory use and scalable. All information about add-ins and extensions is cached and lazy loaded.
 
 To get a better idea of how information is loaded and cached, let's analyze the following example:

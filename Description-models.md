@@ -1,3 +1,4 @@
+
 Every add-in and add-in root has to provide a description of the extensibility elements it provides. There are two ways of doing this:
 
 * **Using custom attributes**: Mono.Addins provides several attributes which can be used to mark classes as extensions or extension points. Attributes can also be used to declare add-in information and dependencies.
@@ -11,7 +12,7 @@ Here is a summary of all custom attributes that can be used to describe an exten
 Add-in definition:
 
 |Attribute|Target|Description|
-|---------|------|-----------|
+|:---------|:------|:-----------|
 |AddinAttribute|Assembly|Declares that an assembly is an add-in|
 |AddinRootAttribute|Assembly|Declares that an assembly is an add-in host|
 |AddinAuthorAttribute|Assembly|Author of an add-in|
@@ -24,21 +25,21 @@ Add-in definition:
 Extension points:
 
 |Attribute|Target|Description|
-|---------|------|-----------|
+|:---------|:------|:-----------|
 |ExtensionPointAttribute|Assembly|Declares an extension point|
 |TypeExtensionPointAttribute|Class|Declares a type extension point|
 
 Extensions:
 
 |Attribute|Target|Description|
-|---------|------|-----------|
+|:---------|:------|:-----------|
 |ExtensionAttribute|Class|Declares a new type extension|
 |ExtensionAttributeAttribute|Class|Declares an attribute value for a type extension (used together with ExtensionAttribute)|
 
 Custom extension nodes:
 
 |Attribute|Target|Description|
-|---------|------|-----------|
+|:---------|:------|:-----------|
 |ExtensionNodeAttribute|Class|Can be applied to an ExtensionNode subclass to specify some node type metadata such as name or description|
 |ExtensionNodeChildAttribute|Class|Can be applied to an ExtensionNode subclass to specify child node types|
 |NodeAttributeAttribute|Several|Can be applied to a field, property, parameter or class to bind a member to an extension node attribute|
@@ -52,7 +53,7 @@ An XML add-in manifest is an XML file which contains extension model definitions
 Here is a summary of the elements that can be used to describe an extension model:
 
 |Element|Description|
-|:-------|-----------|
+|:-------|:-----------|
 |/Addin|Root element for add-in and add-in root descriptions|
 |/Addin/Runtime/Import|Declares that an assembly or data file belongs to the add-in|
 |/Addin/Runtime/ScanExclude|Declares that a file or directory must be ignored by the add-in scanner|

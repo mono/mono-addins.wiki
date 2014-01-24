@@ -1,4 +1,3 @@
-
 Every add-in and add-in root has to provide a description of the extensibility elements it provides. There are two ways of doing this:
 
 * **Using custom attributes**: Mono.Addins provides several attributes which can be used to mark classes as extensions or extension points. Attributes can also be used to declare add-in information and dependencies.

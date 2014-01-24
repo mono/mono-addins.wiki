@@ -4,7 +4,7 @@ Extensions can be declared using:
 * Any [[custom attribute|Extension Points#CustomExtensionAttribute]] declared in an extension point using the ExtensionAttributeType property.
 * An XML manifest.
 
-## Declaration using Mono.Addins.ExtensionNode
+### Declaration using Mono.Addins.ExtensionNode
 
 The **Mono.Addins.ExtensionNode** attribute can be applied to a type or to an assembly:
 * When applied to a type, it declares a **type extension**. The extension point being extended is determined by looking at the base types and some properties of the attribute:
@@ -46,7 +46,7 @@ public class HelloCommand: ICommand
 }
 ```
 
-## Declaration using a Custom Extension Attribute
+### Declaration using a Custom Extension Attribute
 
 Extension points can define custom attributes to be used to declare their extensions. Such custom attributes must subclass **Mono.Addins.CustomExtensionAttribute**, which has the following properties (all optional):
 
@@ -67,7 +67,7 @@ Here is an example of custom attributes being used to define some buttons in a t
 [assembly:ToolButton (Id="CloseCmd", InsertAfter="Separator1" Label="Close")]
 ```
 
-## Declaration using an XML manifest
+### Declaration using an XML manifest
 
 Given the [[sample extension point|Extension Points#ManifestExample]] described in the previous section, the following extension would then be correct in an add-in:
 

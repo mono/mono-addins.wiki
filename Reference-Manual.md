@@ -49,5 +49,5 @@ If you are interested only in learning what Mono.Addins is about, the [[Programm
 * [[Add-in folders for host applications|Add-in Discovery#wiki-add-in-folders-for-host-applications]]
 * [[User-specific add-in folders|Add-in Discovery#wiki-user-specific-add-in-folders]]
 * [[System-wide add-in folders|Add-in Discovery#wiki-system-wide-add-in-folders]]
-* [[Add-in folders used by the global add-in registry|wiki-add-in-folders-used-by-the-global-add-in-registry]]
+* [[Add-in folders used by the global add-in registry|Add-in Discovery#wiki-add-in-folders-used-by-the-global-add-in-registry]]
 * [[Add-ins in the GAC|Add-in Discovery#wiki-add-ins-in-the-gac]]

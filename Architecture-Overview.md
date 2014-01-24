@@ -25,6 +25,7 @@ We want to allow add-ins to run a custom command at application startup. Add-ins
 
 The Text Editor application is composed by an assembly (TextEditor.exe) with the following code:
 
+```c#
     using System;
     using Mono.Addins;
     
@@ -47,6 +48,7 @@ The Text Editor application is composed by an assembly (TextEditor.exe) with the
     {
         void Run ();
     }
+```
 
 This code shows some declarations and initializations that you have to do in all extensible applications:
 * The **\[AddinRoot\]** attribute applied to an assembly declares that this assembly is an add-in host. All add-in hosts must have an identifier and a version number.
@@ -59,6 +61,7 @@ This code shows some declarations and initializations that you have to do in all
 
 This sample add-in is implemented in a separate assembly:
 
+```c#
     using System;
     using Mono.Addins;
     
@@ -73,6 +76,7 @@ This sample add-in is implemented in a separate assembly:
             Console.WriteLine ("Hello World!");
         }
     }
+```
 
 Add-ins must be marked with the **\[Addin\]** attribute to be recognized as add-ins. Add-ins must also declare the add-in hosts they are extending by using the **\[AddinDependency\]** attribute. Notice that an add-in can extend several add-in hosts, and it can even extend other add-ins which declare their own extension points. The AddinDependency attribute must specify the host/add-in id and its version number.
 

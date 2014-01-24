@@ -15,7 +15,7 @@ In order to clarify all those concepts, let's see a very simple example of an ap
 
 The idea is to implement a Text Editor which can be extended by add-ins. The following diagram shows the extension points that the editor will offer, and how they are extended by several add-ins:
 
-[[images/500px-Mono-addins-sample.png]]
+[[/images/500px-Mono-addins-sample.png]]
 
 Subsequent chapters of this document will explain how to use Mono.Addins to provide different kinds of extensibility features to the editor. Now let's start with the skeleton of the application and a very simple extension.
 
@@ -86,7 +86,7 @@ By applying the **\[Extension\]** attribute to a class we are declaring a new ex
 
 Extensible applications are often composed by at least one executable assembly and by one library. The executable is the driver of the application and implements the most important logic. The library provides a public API which defines interfaces and classes which can be used or subclassed by add-ins. So the most basic architecture would look like this:
 
-[[images/500px-Addin-arch1.png]]
+[/[images/500px-Addin-arch1.png]]
 
 Mono.Addins is based on what could be called an strongly typed extension model. In this model, extensible applications need to explicitly declare all extension points they provide, and extension points need to define the type of information they accept. All that extensibility information constitute what we call an add-in root.
 
@@ -94,7 +94,7 @@ Mono.Addins is based on what could be called an strongly typed extension model. 
 
 Extensible applications must declare one add-in root, but they can also declare more than one. Defining several add-in roots is useful for applications composed by several modules. In this way it is possible to implement add-ins which target specific modules of the application. For example, an application might implement some logic in one assembly and the GUI in another assembly. In this way it would be possible to build add-ins for extending the logic (with no GUI dependencies), and add-ins for extending the GUI, or add-ins extending both:
 
-[[images/500px-Addin-arch2.png]]
+[[/images/500px-Addin-arch2.png]]
 
 In order to allow this kind of architectures, add-in roots must have an **unique identifier**. Add-ins must then specify the add-in root(s) they extend by referencing this ID. Add-in roots also have a **version number**, which is used to ensure consistency between the extension points they provide, and the extensions provided by add-ins.
 
@@ -102,7 +102,7 @@ Add-in roots can be bound to one or more assemblies, which can be executables or
 
 For example:
 
-[[images/500px-Addin-arch3.png]]
+[[/images/500px-Addin-arch3.png]]
 
 In this example, an application is composed by two executables: a console app and a graphical app. Both executables share the same logic libraries, and the GUI app has a GUI library and a components library. The application defines two add-in roots:
 
@@ -130,7 +130,7 @@ Add-ins have many similarities to add-in roots, because add-ins can also behave 
 
 The following diagram shows an add-in composed by two assemblies, and extended by another add-in:
 
-[[images/500px-Addin-arch4.png]]
+[[/images/500px-Addin-arch4.png]]
 
 Add-in roots and add-ins are described using the same Add-in Description Model, but they are handled differently by the add-in engine. Add-in root assemblies are loaded by applications hosts like regular assemblies, while add-ins are dynamically discovered and loaded by the add-in engine.
 

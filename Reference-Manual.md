@@ -1,0 +1,53 @@
+
+This document provides a detailed description of all features of Mono.Addins.
+If you are interested only in learning what Mono.Addins is about, the [[Programming Guide]] may be a more appropriate document.
+
+**[[Description of Add-ins and Add-in Roots]]**
+* [[Description models]]
+ * [[Custom Attributes|Description models#Custom Attributes]]
+ * [[XML Manifest|Description models#XML Manifest]]
+* [[The add-in header]]
+* [[Add-in naming conventions]]
+* [[Files included in an add-in]]
+* [[Dependencies of an add-in]]
+* [[Extension Points]]
+* [[Extensions]]
+* [[Nodes with children]]
+* [[Node sets]]
+* [[Conditions]]
+* [[Optional Modules]]
+
+**[[Custom Extension Node Types]]**
+* [[Custom extension node implementation|Custom Extension Node Types#Custom extension node implementation]]
+* [[Extension node deserialization|Custom Extension Node Types#Extension node deserialization]]
+* [[Getting add-in types, files and resources|Custom Extension Node Types#Getting add-in types, files and resources]]
+* [[Working with add-in files|Custom Extension Node Types#Working with add-in files]]
+* [[The private data directory|Custom Extension Node Types#The private data directory]]
+* [[Default node name and description|Custom Extension Node Types#Default node name and description]]
+* [[Handling children|Custom Extension Node Types#Handling children]]
+* [[Localizable extension nodes|Custom Extension Node Types#Localizable extension nodes]]
+* [[Controlling add-in loading|Custom Extension Node Types#Controlling add-in loading]]
+
+**[[Localization of Add-ins]]**
+* [[Localization with gettext|Localization of Add-ins#Localization with gettext]]
+* [[Localization with String Resources|Localization of Add-ins#Localization with String Resources]]
+* [[Localization with String Table|Localization of Add-ins#Localization with String Table]]
+* [[Custom Localizers|Localization of Add-ins#Custom Localizers]]
+* [[Getting Localized Strings|Localization of Add-ins#Getting Localized Strings]]
+
+**[[Handling Add-ins at Run-time]]**
+* [[Initialization of the add-in manager|Handling Add-ins at Run-time#Initialization of the add-in manager]]
+* [[Querying Extension Points|Handling Add-ins at Run-time#Querying Extension Points]]
+* [[Extension points based on TypeExtensionNode|Handling Add-ins at Run-time#Extension points based on TypeExtensionNode]]
+* [[Extension Events|Handling Add-ins at Run-time#Extension Events]]
+
+**[[Add-in Discovery]]**
+* [[Initialization of the Add-in Registry|Add-in Discovery#Initialization of the Add-in Registry]]
+* [[Location of registries|Add-in Discovery#Location of registries]]
+* [[Add-in folders|Add-in Discovery#Add-in folders]]
+* [[The default add-in folder|Add-in Discovery#The default add-in folder]]
+* [[Add-in folders for host applications|Add-in Discovery#Add-in folders for host applications]]
+* [[User-specific add-in folders|Add-in Discovery#User-specific add-in folders]]
+* [[System-wide add-in folders|Add-in Discovery#System-wide add-in folders]]
+* [[Add-in folders used by the global add-in registry|Add-in Discovery#Add-in folders used by the global add-in registry]]
+* [[Add-ins in the GAC|Add-in Discovery#Add-ins in the GAC]]

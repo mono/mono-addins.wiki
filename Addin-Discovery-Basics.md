@@ -12,7 +12,7 @@ AddinManager.Initialize ("[ApplicationData]/MyApplication")
 then by default add-ins will be searched in:
 
 * /usr/lib/MyApplication
-* [[ApplicationData]]/MyApplication/addins
+* [ApplicationData]/MyApplication/addins
 
 ! Including Add-in Directories
 

@@ -35,10 +35,11 @@ If you are interested only in learning what Mono.Addins is about, the [[Programm
 * [[Getting Localized Strings|Localization of Add-ins#wiki-getting-localized-strings]]
 
 **[[Handling Add-ins at Run-time]]**
-* [[Initialization of the add-in manager|Handling Add-ins at Run-time#Initialization of the add-in manager]]
-* [[Querying Extension Points|Handling Add-ins at Run-time#Querying Extension Points]]
-* [[Extension points based on TypeExtensionNode|Handling Add-ins at Run-time#Extension points based on TypeExtensionNode]]
-* [[Extension Events|Handling Add-ins at Run-time#Extension Events]]
+* [[Initialization of the add-in manager|Handling Add-ins at Run-time#wiki-initialization-of-the-add-in-manager]]
+* [[Querying Extension Points|Handling Add-ins at Run-time#wiki-querying-extension-points]]
+* [[Querying Type-bound Extension Points|wiki-querying-type-bound-extension-points]]
+* [[Extension Object Lifetime|Handling Add-ins at Run-time#wiki-extension-object-lifetime]]
+* [[Extension Events|Handling Add-ins at Run-time#wiki-extension-events]]
 
 **[[Add-in Discovery]]**
 * [[Initialization of the Add-in Registry|Add-in Discovery#Initialization of the Add-in Registry]]

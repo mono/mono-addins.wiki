@@ -28,11 +28,11 @@ If you are interested only in learning what Mono.Addins is about, the [[Programm
 * [[Controlling add-in loading|Custom Extension Node Types#wiki-controlling-add-in-loading]]
 
 **[[Localization of Add-ins]]**
-* [[Localization with gettext|Localization of Add-ins#Localization with gettext]]
-* [[Localization with String Resources|Localization of Add-ins#Localization with String Resources]]
-* [[Localization with String Table|Localization of Add-ins#Localization with String Table]]
-* [[Custom Localizers|Localization of Add-ins#Custom Localizers]]
-* [[Getting Localized Strings|Localization of Add-ins#Getting Localized Strings]]
+* [[Localization with gettext|Localization of Add-ins#wiki-localization-with-gettext]]
+* [[Localization with String Resources|Localization of Add-ins#wiki-localization-with-string-resources]]
+* [[Localization with String Table|Localization of Add-ins#wiki-localization-with-string-table]]
+* [[Custom Localizers|Localization of Add-ins#wiki-custom-localizers]]
+* [[Getting Localized Strings|Localization of Add-ins#wiki-getting-localized-strings]]
 
 **[[Handling Add-ins at Run-time]]**
 * [[Initialization of the add-in manager|Handling Add-ins at Run-time#Initialization of the add-in manager]]

@@ -18,14 +18,14 @@ then by default add-ins will be searched in:
 
 Additional paths can be included to the default add-in search paths by using a **.addins** file. A .addins file is an XML file which looks like this:
 
-{code:xml}
+```xml
 <Addins>
 	<Directory>/some/directory</Directory>
 	<Directory include-subdirs="true">/some/other/directory</Directory>
 	<Directory>../some/relative/dir</Directory>
 	<Exclude>some/directory</Exclude>
 </Addins>
-{code:xml}
+```
 
 When a registry is looking for add-ins in a folder and it finds a .addins file, it will parse it and will start recursively looking for add-ins in the referenced folders (which can also contain other .addins files).
 

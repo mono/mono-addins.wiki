@@ -2,7 +2,7 @@ Extension data doesn't always need to be type metadata. Mono.Addins also support
 
 Extension data can be specified using custom attributes, but it is also possible to use XML as explained in following chapters. For now, we'll stick to custom attributes.
 
-## Declaring a Data-only Extension Point
+### Declaring a Data-only Extension Point
 
 Here is an example of how to declare a data extension point:
 
@@ -28,7 +28,7 @@ The **[ExtensionPoint]** attribute can be used at assembly level to declare a da
 
 The **ExtensionAttributeType** property can be used to specify the custom attribute to be used to declare the extensions. The specified custom attribute must follow the rules explained in the [[Type Extension Metadata]] section.
 
-## Declaring Data Extensions
+### Declaring Data Extensions
 
 An add-in extending the above extension point would look like this:
 
@@ -46,7 +46,7 @@ using Mono.Addins;
 
 The above example declares two extensions of the **/HelloWorld/WelcomeMessages** extension point.
 
-## Querying Data Extension Points
+### Querying Data Extension Points
 
 The main application can query the data extension point using AddinManager.GetExtensionNodes():
 

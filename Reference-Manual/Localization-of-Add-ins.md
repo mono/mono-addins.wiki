@@ -1,4 +1,3 @@
-
 Mono.Addins has some basic support for creating add-ins localized to different languages. It provides:
 
 * 3 types of localizers: ''gettext'', string resources and string table, but it is possible to use custom localizers by implementing the IAddinLocalizerFactory interface.
@@ -141,4 +140,4 @@ class SomeAddinWindow: Gtk.Window
 }
 ```
 
-See the [[[[Mono.Addins_Reference_Manual#Localizable_extension_nodes|Localizable Extension Nodes]]]] section to know more about creating localizable extension node types.
+See the [[Custom Extension Node Types#wiki-localizable-extension-nodes|Localizable Extension Nodes]] section to know more about creating localizable extension node types.

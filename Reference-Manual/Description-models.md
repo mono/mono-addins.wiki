@@ -4,7 +4,7 @@ Every add-in and add-in root has to provide a description of the extensibility e
 * **Using an add-in manifest**: a manifest is an XML description of an add-in. Attributes are very easy to use, but not all extensibility features that Mono.Addins provides can be expressed using attributes.
 
 It is allowed to use a mix of both approaches to describe an add-in. That is, an add-in could declare simple extensions using attributes, and more complex extensions in a manifest embedded as a resource.
-## Custom Attributes
+### Custom Attributes
 
 Here is a summary of all custom attributes that can be used to describe an extension model. All these attributes belong to the Mono.Addins namespace.
 
@@ -43,7 +43,7 @@ Custom extension nodes:
 |ExtensionNodeChildAttribute|Class|Can be applied to an ExtensionNode subclass to specify child node types|
 |NodeAttributeAttribute|Several|Can be applied to a field, property, parameter or class to bind a member to an extension node attribute|
 
-## XML Manifest
+### XML Manifest
 
 Any declaration that can be done using custom attributes can also be done in a manifest, but not everything that can be declared in a manifest can also be expressed using custom attributes.
 

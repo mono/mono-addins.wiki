@@ -9,7 +9,7 @@ AddinManager.Initialize ("[ApplicationData]/MyApplication")
 The path provided as parameter to Initialize can be:
 
 * A relative or absolute path
-* A path relative to a known system folder. Known system folders can be specified by enclosing them in brackets. So in the example, [[ApplicationData]] is going to be replaced by the value of Environment.SpecialFolder.ApplicationData.
+* A path relative to a known system folder. Known system folders can be specified by enclosing them in brackets. So in the example, [ApplicationData] is going to be replaced by the value of Environment.SpecialFolder.ApplicationData.
 
 The registry can be updated by an application by this call:
 

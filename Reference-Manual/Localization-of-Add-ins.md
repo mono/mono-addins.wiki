@@ -140,4 +140,4 @@ class SomeAddinWindow: Gtk.Window
 }
 ```
 
-See the [[Custom Extension Node Types#wiki-localizable-extension-nodes|Localizable Extension Nodes]] section to know more about creating localizable extension node types.
+See the [[Localizable extension nodes|Custom Extension Node Types#wiki-localizable-extension-nodes]] section to know more about creating localizable extension node types.

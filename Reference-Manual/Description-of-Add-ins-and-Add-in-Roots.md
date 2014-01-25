@@ -1,7 +1,6 @@
-
 * [[Description models]]
  * [[Custom Attributes|Description models#Custom Attributes]]
- * [[XML Manifest|Description models#XML Manifest]]
+ * [[XML Manifest|Description models#wiki-xml-manifest]]
 * [[The add-in header]]
 * [[Add-in naming conventions]]
 * [[Files included in an add-in]]

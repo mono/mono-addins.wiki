@@ -1,4 +1,3 @@
-
 Add-ins must explicitly declare dependencies on add-in roots or other add-ins. Dependencies are specified using the add-in identifier and the version number. The dependency will be satisfied if the add-in engine can find an add-in with the same or greater version number (unless the CompatVersion attribute of that add-in is also set to a greater version).
 
 Dependencies can be declared using the **Mono.Addins.AddinDependency** attribute:
@@ -24,7 +23,7 @@ If the referenced and referencer add-ins belong to different namespaces, the "::
 
 Notice that without the "::" prefix, the reference id would be interpreted as "AwesomeExtensions.TextEditor.Core".
 
-## Declaration using an XML manifest
+### Declaration using an XML manifest
 
 Dependencies are declared in the **Dependencies** element:
 

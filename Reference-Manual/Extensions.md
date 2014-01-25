@@ -1,7 +1,6 @@
-
 Extensions can be declared using:
 * The **[Mono.Addins.ExtensionNode]** attribute
-* Any [[custom attribute|Extension Points#CustomExtensionAttribute]] declared in an extension point using the ExtensionAttributeType property.
+* Any [[custom attribute|Extension Points#wiki-extension-metadata]] declared in an extension point using the ExtensionAttributeType property.
 * An XML manifest.
 
 ### Declaration using Mono.Addins.ExtensionNode

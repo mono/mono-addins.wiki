@@ -41,7 +41,7 @@ The custom attribute type has to follow some basic rules:
 * There must be a read/write property or a field for each metadata value. This property or field must have the [NodeAttribute] attribute applied to it.
 * If the class has a constructor that sets some properties or fields, each parameter must have a [NodeAttribute (name)] attribute applied to it. The 'name' specified in the attribute must be one of the metadata properties or fields.
 
-## Declaring Type Extensions with Metadata
+### Declaring Type Extensions with Metadata
 
 When an type extension point is bound to a custom metadata attribute, that attribute can be directly used to declare extensions, in place of the generic [Extension] attribute. For example:
 
@@ -67,7 +67,7 @@ The [Command] attribute (defined above) does two things:
 * Specifies that the HelloCommand class is an extension of the ICommand extension point.
 * Specifies some metadata for that extension. In the example, it sets the Label property to "Hello command".
 
-## Querying Metadata
+### Querying Metadata
 
 Metadata can be queried using the **AddinManager.GetExtensionNodes()** method. When an extension point is bound to a custom metadata attribute, the type of the extension node returned by GetExtensionNodes will be **TypeExtensionNode<T>**, where T is the type of the custom attribute. This type has a **Data** property which is an instance of the custom attribute declared for the extension object.
 

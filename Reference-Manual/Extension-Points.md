@@ -1,4 +1,3 @@
-
 Extension points can be declared in an assembly using the following attributes:
 
 * **[Mono.Addins.TypeExtensionPoint]**: applied to a type, declares an extension point bound to that type.
@@ -38,7 +37,7 @@ public class HelloCommand: ICommand
 }
 ```
 
-## Multiple extension points for a single type
+### Multiple extension points for a single type
 
 It is possible to declare several extension points for a single type. In this case, the Path property has to be used to identify each extension point. For example:
 
@@ -62,7 +61,7 @@ public class HelloCommand: ICommand
 public class SomeSpecialCommand: ICommand
 { ... }
 ```
-## Extension metadata
+### Extension metadata
 
 The **ExtensionAttributeType** property specifies a custom attribute to be used for declaring extensions for this extension point. This attribute can also be used to define custom metadata for the extensions. For example:
 
@@ -109,7 +108,7 @@ The custom attribute type has to follow some basic rules:
 * There must be a read/write property or a field for each metadata value. This property or field must have the [NodeAttribute] attribute applied to it.
 * If the class has a constructor that sets some properties or fields, each parameter must have a [NodeAttribute (name)] attribute applied to it. The 'name' specified in the attribute must be one of the metadata properties or fields.
 
-## Generic extension points
+### Generic extension points
 
 A generic extension point is not bound to any particular type and can be used, for example, to declare data extensions:
 
@@ -140,7 +139,7 @@ Or the same, using an XML manifest:
 </ExtensionModel>
 ```
 
-## Extension points with multiple extension nodes
+### Extension points with multiple extension nodes
 
 It is possible to define extension points which accept several types of extensions. This can be done by defining several [ExtensionPoint] attributes on the same extension path. For example:
 
@@ -183,7 +182,7 @@ Or the same, using an XML manifest:
 	</Extension>
 </ExtensionModel>
 ```
-## Declaration using an XML manifest
+### Declaration using an XML manifest
 
 Let's see how an extension point can be declared in an XML manifest using an example which would allow extending the toolbar of a Text Editor application:
 

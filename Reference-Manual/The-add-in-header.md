@@ -3,7 +3,6 @@ Every add-in and root has a header which specifies basic information about the e
 The description of an add-in root looks similar to the description of an add-in. In fact, from the point of view of the add-in engine, add-ins and add-in roots are almost the same, so they use the same description model. The following sections describe in detail all information that can be included in an add-in or add-in root description. The term "add-in" is used generically in this chapter to refer to add-ins and add-in roots, unless specifically differenced.
 
 ### Declaration using custom attributes
-
 Assemblies can be marked as being add-ins or add-in roots using one of the following attributes:
 
 * **[Mono.Addins.Addin]**: specifies that the assembly is an add-in.

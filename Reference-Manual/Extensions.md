@@ -68,7 +68,7 @@ Here is an example of custom attributes being used to define some buttons in a t
 
 ### Declaration using an XML manifest
 
-Given the [[sample extension point|Extension Points#ManifestExample]] described in the previous section, the following extension would then be correct in an add-in:
+Given the [[sample extension point|Extension Points#wiki-declaration-using-an-xml-manifest]] described in the previous section, the following extension would then be correct in an add-in:
 
 ```xml
 <Addin namespace="TextEditor" id="Core" version="1.0" ...>

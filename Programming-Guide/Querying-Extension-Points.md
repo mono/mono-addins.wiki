@@ -4,7 +4,7 @@ The AddinManager class provides several methods which can be used to query exten
 
 That is, if you use **AddinManager.GetExtensionObjects<ICommand>()** to get the list of registered commands, the definition of the ICommand interface must be done in the same assembly.
 
-## Shared and non-Shared Objects
+### Shared and non-Shared Objects
 
 In the previous section, the **AddinManager.GetExtensionObjects()** method was used to get a list of objects registered in an extension point. By default, GetExtensionObjects() will always return the same set of instances for a given type, but it has an optional **reuseInstances** parameter which can be used to change this behavior. Here is an example:
 
@@ -36,7 +36,7 @@ class MainClass
 }
 ```
 
-## Extension Nodes
+### Extension Nodes
 
 The AddinManager class takes care of locating and loading the add-ins that provide extensions, and creates the instances for each registered type.
 
@@ -67,7 +67,7 @@ In this example, we get all extension nodes registered for the ICommand extensio
 
 By using **AddinManager.GetExtensionNodes()** it is possible to delay the creation of extension objects until really necessary. It is important to notice that not only the creation of the object will be delayed, but also the loading of the add-ins extending that extension point.
 
-## More Information
+### More Information
 
 The [[Handling Add-ins at Run-time]] section has more information about how to query extension points.
 

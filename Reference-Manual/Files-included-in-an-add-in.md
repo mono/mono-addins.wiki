@@ -1,9 +1,8 @@
-
 An add-in may be composed by several assemblies and data files. Those files must be declared in the main assembly using custom attributes, or in the XML manifest.
 
 It is important to properly declare all files used by an add-in. For example, when a type from the add-in is required (e.g. an ICommand implementation), only properly declared assemblies will be checked. This information is also used by setup tools to know exactly what needs to be packaged when creating an add-in package.
 
-## Declaration using custom attributes
+### Declaration using custom attributes
 
 Assemblies can be included using the **Mono.Addins.ImportAddinAssembly** attribute, and data files using **Mono.Addins.ImportAddinFile**:
 
@@ -15,7 +14,7 @@ Assemblies can be included using the **Mono.Addins.ImportAddinAssembly** attribu
 
 The **Scan** property can be set to _false_ in [ImportAddinAssembly] attributes to specify that the included assembly has to be ignored by the add-in scanner (so it won't be considered for importing extensions or extension points). The default value is _true_.
 
-## Declaration using an XML manifest
+### Declaration using an XML manifest
 
 File and assembly imports are declared inside the **Runtime** element:
 

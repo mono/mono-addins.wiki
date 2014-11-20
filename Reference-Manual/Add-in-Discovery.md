@@ -1,4 +1,5 @@
-
+|[[Home]] > [[Reference Manual]] > Add-in Discovery|
+|:---|
 
 Mono.Addins provides a very flexible model for specifying where add-ins should be looked up.
 

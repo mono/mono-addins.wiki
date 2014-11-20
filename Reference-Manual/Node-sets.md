@@ -1,3 +1,5 @@
+|[[Home]] > [[Reference Manual]] > [[Description of Add ins and Add in Roots]] > Node sets|
+|:---|
 
 Node sets allows grouping a set of extension node declarations and give an identifier to that group (the node set). Once a node set is declared, it can be referenced from several extension points which use the same extension node structure. Extension node sets also allow declaring recursive extension nodes, that is, extension nodes with a tree structure.
 

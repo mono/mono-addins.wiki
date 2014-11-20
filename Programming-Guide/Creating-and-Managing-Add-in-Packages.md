@@ -1,3 +1,5 @@
+|[[Home]] > [[Programming Guide]] > Creating and Managing Add in Packages|
+|:---|
 
 Mono.Addins follows the _xcopy_ model for managing add-ins: to install an add-in, all that needs to be done is to copy it to the application's add-ins folder. However, applications may want to offer an user interface for managing add-ins, and even may need to provide an on-line repository from which users can browse and install add-ins. Mono.Addins provides an API and a command line tool which makes it easier to implement add-in management tools in applications.
 

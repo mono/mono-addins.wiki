@@ -1,3 +1,6 @@
+|[[Home]] > [[Reference Manual]] > [[Description of Add ins and Add in Roots]] > Extensions|
+|:---|
+
 Extensions can be declared using:
 * The **[Mono.Addins.ExtensionNode]** attribute
 * Any [[custom attribute|Extension Points#wiki-extension-metadata]] declared in an extension point using the ExtensionAttributeType property.

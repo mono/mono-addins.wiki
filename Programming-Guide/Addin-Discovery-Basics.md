@@ -1,3 +1,6 @@
+|[[Home]] > [[Programming Guide]] > Addin Discovery Basics|
+|:---|
+
 Mono.Addins provides a flexible model for specifying where add-ins should be looked up. By default, add-ins are searched in two paths:
 
 * The application startup path (that is, where the main exe resides)

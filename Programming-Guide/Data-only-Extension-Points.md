@@ -1,3 +1,6 @@
+|[[Home]] > [[Programming Guide]] > Data-only Extension Points|
+|:---|
+
 Extension data doesn't always need to be type metadata. Mono.Addins also supports **data-only extension points**. Applications are composed by code and by data. Type extensions points allow extending the code, data extension points allow extending data. For example, a word processor application could declare an extension point for registering document templates, or the main menu could be declared as an extensible data structure. Mono.Addins offers a common API and extension model for all kinds of extensions.
 
 Extension data can be specified using custom attributes, but it is also possible to use XML as explained in following chapters. For now, we'll stick to custom attributes.

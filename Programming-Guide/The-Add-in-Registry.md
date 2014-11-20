@@ -1,3 +1,6 @@
+|[[Home]] > [[Programming Guide]] > The Add in Registry|
+|:---|
+
 Mono.Addins keeps all information about add-ins in a Registry. The add-in engine uses this registry to get information about existing add-ins and the extensions those implement. Queries on the add-in registry are fast and can be done without having to load the actual add-ins, saving time and memory in the host application. The add-ins are loaded only when objects instances or resources need to be loaded.
 
 The location of the add-in registry can be specified when initializing the add-in engine. For example:

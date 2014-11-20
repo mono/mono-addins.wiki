@@ -1,4 +1,4 @@
-|[[Home]] > [[Reference Manual]]|
+|[[Home]] > [[Reference Manual]] > Description of Add ins and Add in Roots|
 |:---|
 
 * [[Description models]]

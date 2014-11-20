@@ -1,3 +1,6 @@
+|[[Home]] > [[Programming Guide]] > Type Extension Metadata|
+|:---|
+
 In the previous sections we've seen how a type can be registered as an extension. It is often useful to provide additional metadata in such extensions, so that the host application can get additional information about registered objects even before having to create them. For example, the application could define two metadata properties for the ICommand interface: the label and the icon of the command. By using this metadata, the application could show a menu with the command labels and icons, and this could be done without having to create the ICommand instances.
 
 Metadata can be specified using custom attributes. Extension points can specify a custom attribute type which can be used to define metadata.

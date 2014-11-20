@@ -1,3 +1,6 @@
+|[[Home]] > Programming Guide|
+|:---|
+
 This guide explains the basic concepts of Mono.Addins:
 
 * [[Extension Points and Extensions]]

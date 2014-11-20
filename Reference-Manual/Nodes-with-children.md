@@ -1,3 +1,5 @@
+|[[Home]] > [[Reference Manual]] > [[Description of Add ins and Add in Roots]] > Nodes with children|
+|:---|
 
 Extension nodes may have child nodes. In this case an extension node behaves like an extension point, and the extension node must declare the kind of child nodes it accepts. For example:
 

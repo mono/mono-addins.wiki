@@ -1,3 +1,6 @@
+|[[Home]] > [[Reference Manual]] > [[Description of Add ins and Add in Roots]] > Files included in an add-in|
+|:---|
+
 An add-in may be composed by several assemblies and data files. Those files must be declared in the main assembly using custom attributes, or in the XML manifest.
 
 It is important to properly declare all files used by an add-in. For example, when a type from the add-in is required (e.g. an ICommand implementation), only properly declared assemblies will be checked. This information is also used by setup tools to know exactly what needs to be packaged when creating an add-in package.

@@ -1,3 +1,6 @@
+|[[Home]] > [[Reference Manual]] > [[Description of Add ins and Add in Roots]] > Extension Points|
+|:---|
+
 Extension points can be declared in an assembly using the following attributes:
 
 * **[Mono.Addins.TypeExtensionPoint]**: applied to a type, declares an extension point bound to that type.

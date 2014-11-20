@@ -1,4 +1,5 @@
-*[[Home]]* > *Reference Manual*
+|[[Home]] > Reference Manual|
+|:---|
 
 This document provides a detailed description of all features of Mono.Addins.
 If you are interested only in learning what Mono.Addins is about, the [[Programming Guide]] may be a more appropriate document.

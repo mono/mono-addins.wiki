@@ -1,3 +1,6 @@
+|[[Home]] > [[Programming Guide]] > Querying Extension Points|
+|:---|
+
 The AddinManager class provides several methods which can be used to query extension points, which are described below. It is important to follow a basic rule:
 
 **_Extension points can only be queried by the assemblies that declare them_**

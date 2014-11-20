@@ -1,3 +1,6 @@
+|[[Home]] > [Reference Manual] > Description of Add ins and Add in Roots|
+|:---|
+
 * [[Description models]]
  * [[Custom Attributes|Description models#wiki-custom-attributes]]
  * [[XML Manifest|Description models#wiki-xml-manifest]]

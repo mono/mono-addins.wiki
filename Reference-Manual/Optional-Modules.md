@@ -1,3 +1,5 @@
+|[[Home]] > [[Reference Manual]] > [[Description of Add ins and Add in Roots]] > Optional Modules|
+|:---|
 
 By using optional modules, and add-in can declare extensions which will be registered only if some specified add-in dependencies can be satisfied.
 

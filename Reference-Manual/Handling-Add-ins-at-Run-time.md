@@ -1,4 +1,5 @@
-
+|[[Home]] > [[Reference Manual]] > Handling Add ins at run time|
+|:---|
 
 The Mono.Addins API provides several classes to be used by add-in hosts for handling add-ins at run-time. Most of the operations can be done with the class Mono.Addins.AddinManager, which provides methods for:
 

@@ -1,3 +1,6 @@
+|[[Home]] > FAQ|
+|:---|
+
 ### About Mono.Addins
 
 #### What is Mono.Addins?

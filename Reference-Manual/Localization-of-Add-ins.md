@@ -1,3 +1,6 @@
+|[[Home]] > [[Reference Manual]] > Localization of Add-ins|
+|:---|
+
 Mono.Addins has some basic support for creating add-ins localized to different languages. It provides:
 
 * 3 types of localizers: ''gettext'', string resources and string table, but it is possible to use custom localizers by implementing the IAddinLocalizerFactory interface.

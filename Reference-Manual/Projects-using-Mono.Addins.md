@@ -1,3 +1,6 @@
+|[[Home]] > Projects using Mono.Addins|
+|:---|
+
 This is a list of projects and applications that are using Mono.Addins.
 
 If you are using Mono.Addins and your project is not in the list, please add a comment to this page and I will add it.

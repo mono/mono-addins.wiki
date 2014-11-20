@@ -1,3 +1,6 @@
+|[[Home]] > [[Reference Manual]] > [[Description of Add ins and Add in Roots]] > Dependencies of an add-in|
+|:---|
+
 Add-ins must explicitly declare dependencies on add-in roots or other add-ins. Dependencies are specified using the add-in identifier and the version number. The dependency will be satisfied if the add-in engine can find an add-in with the same or greater version number (unless the CompatVersion attribute of that add-in is also set to a greater version).
 
 Dependencies can be declared using the **Mono.Addins.AddinDependency** attribute:

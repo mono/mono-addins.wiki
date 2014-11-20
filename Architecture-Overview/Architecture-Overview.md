@@ -1,3 +1,6 @@
+|[[Home]] > Architecture Overview|
+|:---|
+
 The extension model used by Mono.Addins is based on four concepts:
 
 * **Add-in host**: an application or library which can be extended by add-ins. Extension possibilities are declared using extension points.

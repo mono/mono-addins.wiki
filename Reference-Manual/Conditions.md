@@ -1,3 +1,5 @@
+|[[Home]] > [[Reference Manual]] > [[Description of Add ins and Add in Roots]] > Conditions|
+|:---|
 
 Add-ins may use ''conditions'' to register nodes in an extension point which are only visible under some contexts. Conditions can only be used in XML manifests.
 

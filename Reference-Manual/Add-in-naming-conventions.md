@@ -1,3 +1,5 @@
+|[[Home]] > [[Reference Manual]] > [[Description of Add ins and Add in Roots]] > Add in naming conventions|
+|:---|
 
 Looking at the previous example it may seem a bit strange to use the identifier "Core" for an add-in root, however it makes a sense when used together with a namespace. The full ID of an add-in is the concatenation of the namespace and the id, so the full ID would be "TextEditor.Core".
 

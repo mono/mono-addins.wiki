@@ -89,7 +89,7 @@ By applying the **\[Extension\]** attribute to a class we are declaring a new ex
 
 Extensible applications are often composed by at least one executable assembly and by one library. The executable is the driver of the application and implements the most important logic. The library provides a public API which defines interfaces and classes which can be used or subclassed by add-ins. So the most basic architecture would look like this:
 
-[/[images/500px-Addin-arch1.png]]
+[[/images/500px-Addin-arch1.png]]
 
 Mono.Addins is based on what could be called an strongly typed extension model. In this model, extensible applications need to explicitly declare all extension points they provide, and extension points need to define the type of information they accept. All that extensibility information constitute what we call an add-in root.
 

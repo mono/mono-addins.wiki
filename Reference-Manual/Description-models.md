@@ -15,7 +15,7 @@ Add-in definition:
 
 |Attribute|Target|Description|
 |:---------|:------|:-----------|
-|AddinAttribute|Assembly|Declares that an assembly is an add-in|
+|[[AddinAttribute]]|Assembly|Declares that an assembly is an add-in|
 |AddinRootAttribute|Assembly|Declares that an assembly is an add-in host|
 |AddinAuthorAttribute|Assembly|Author of an add-in|
 |AddinDependencyAttribute|Assembly|Declares an add-in dependency|

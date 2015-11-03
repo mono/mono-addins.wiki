@@ -21,7 +21,7 @@ Add-in definition:
 |AddinDependencyAttribute|Assembly|Declares an add-in dependency|
 |AddinLocalizerGettextAttribute|Assembly|Declares gettext localizer information for the add-in|
 |AddinModuleAttribute|Assembly|Declares an optional module|
-|ImportAddinAssemblyAttribute|Assembly|Declares that an assembly belongs to an add-in. Useful when an add-in is composed by several assemblies|
+|[[ImportAddinAssemblyAttribute]]|Assembly|Declares that an assembly belongs to an add-in. Useful when an add-in is composed by several assemblies|
 |ImportAddinFileAttribute|Assembly|Declares that a file belongs to an add-in. Useful when an add-in is composed by several files|
 
 Extension points:

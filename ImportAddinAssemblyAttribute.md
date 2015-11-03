@@ -1,3 +1,6 @@
+|[[Home]] > [[Reference Manual]] > [[Description of Add ins and Add in Roots]] > [[Description models]] > ImportAddinAssemblyAttribute|
+|:---|
+
 An attribute used to declare that a particular assembly needs to be imported for use in this add-in.
 
 This is useful when an add-in depends on several non-add-in assemblies.

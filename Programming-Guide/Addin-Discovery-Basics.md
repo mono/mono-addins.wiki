@@ -35,3 +35,5 @@ When a registry is looking for add-ins in a folder and it finds a .addins file, 
 The Directory element can be used to specify new add-in folders. The search is not recursive by default, but it can be made recursive using the include-subdirs attribute.
 
 The Exclude element can be used to exclude a patch from the add-in search. The provided path can be a directory or a specific file.
+
+**Next topic:** [[Creating and Managing Add-in Packages|Creating and Managing Add-in Packages]]

@@ -56,8 +56,8 @@ The Text Editor application is composed by an assembly (TextEditor.exe) with the
 This code shows some declarations and initializations that you have to do in all extensible applications:
 * The **\[AddinRoot\]** attribute applied to an assembly declares that this assembly is an add-in host. All add-in hosts must have an identifier and a version number.
 * The **AddinManager.Initialize** call initializes the add-in engine. It must be called before doing any operation with the AddinManager class.
-* When calling **AddinManager.Registry.Update**, the add-in engine will scan the application directory (and other user-defined add-in directories) looking for add-ins, and will update an internal [add-in registry|The Add-in Registry] which is used to cache add-in information.
-* The **AddinManager.GetExtensionObjects** call can be used to [query an extension point|Querying Extension Points]. It returns a list of objects registered in that extension point.
+* When calling **AddinManager.Registry.Update**, the add-in engine will scan the application directory (and other user-defined add-in directories) looking for add-ins, and will update an internal [[add-in registry|The Add-in Registry]] which is used to cache add-in information.
+* The **AddinManager.GetExtensionObjects** call can be used to   [[query an extension point|Querying Extension Points]]. It returns a list of objects registered in that extension point.
 * The **\[TypeExtensionPoint\]** attribute when applied to a class or interface declares an extension point which accepts objects of that type. In this example, we are creating an extension point for objects implementing the type ICommand.
 
 ### A Sample Add-in

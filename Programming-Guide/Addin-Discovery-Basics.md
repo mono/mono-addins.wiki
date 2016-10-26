@@ -17,7 +17,7 @@ then by default add-ins will be searched in:
 * /usr/lib/MyApplication
 * [ApplicationData]/MyApplication/addins
 
-! Including Add-in Directories
+:warning: Including Add-in Directories
 
 Additional paths can be included to the default add-in search paths by using a **.addins** file. A .addins file is an XML file which looks like this:
 

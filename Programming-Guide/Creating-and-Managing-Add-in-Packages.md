@@ -58,3 +58,5 @@ Mono.Addins provides an add-in management API which can be easily integrated in 
 * The **Mono.Addins.Setup.RepositoryRegistry** class (available through the SetupService.Repositories property) allows registering on-line repositories, and listing available add-ins and add-in updates.
 * The **Mono.Addins.Setup.SetupTool** class can be used to implement an application-specific command line tool for managing add-ins. This tool will behave like _mautil_, but it will not be necessary to provide the application and registry paths, and it can be customized to provide application specific commands.
 * The **Mono.Addins.Gui** assembly provides several classes which implement an add-in manager user interface for GTK# based applications.
+
+**Next topic:** [[Advanced Concepts|Advanced Concepts]]

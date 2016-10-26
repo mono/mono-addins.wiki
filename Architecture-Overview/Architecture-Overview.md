@@ -69,7 +69,7 @@ This sample add-in is implemented in a separate assembly:
     using Mono.Addins;
     
     [assembly:Addin]
-    [assembly:AddinDependency ("HelloWorld", "1.0")]
+    [assembly:AddinDependency ("TextEditor", "1.0")]
     
     [Extension]
     public class HelloCommand: ICommand

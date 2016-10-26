@@ -37,6 +37,7 @@ In the most common case, an add-in host is an application which defines an inter
 
 An add-in host exposes all possible extensions by using extension points.
 
+See [[the Architecture Overview|Architecture Overview]] page for more details on add-in host.
 #### What is an add-in root?
 
 The same as an add-in host.
@@ -54,6 +55,8 @@ Extension points consist of:
 * A path which identifies the extension point. When an add-in wants to extend an application, it has to specify the path of the extension point it wants to extend.
 * A description of the kind of data that the extension point accepts. By default, extension points accept type names (which allow specifying for example a class that implements a service), although they can also be defined to accept other kind of data such as menu items or whatever an application needs. This data type description is done with one or more extension node definitions.
 
+See [[the Extension Points and Extensions|Extension Points and Extensions]] page for more details on add-in host.
+
 #### What is an extension node?
 
 An extension node is the definition of an object that extends an application. For example, it can be the definition of a service, or a menu item.
@@ -61,6 +64,8 @@ An extension node is the definition of an object that extends an application. Fo
 It is important to differentiate between the definition of the object (the extension node) and the object itself. For example, the definition of a service may be the name of the class that implements the service. The definition of a menu item is a set of attributes which include the name, the icon and the command to execute.
 
 Add-ins use extension nodes to register extensions in a specific extension point. Extension nodes are typed, and extension points define the types of nodes they accept.
+
+See [[the Extension Points and Extensions|Extension Points and Extensions]] page for more details on add-in host.
 
 #### Should I use XML manifests or attributes to describe an add-in?
 
@@ -87,9 +92,13 @@ By default, Mono.Addins looks for add-ins in the following locations:
 * The directory of the application (not in sub-directories).
 * The 'addins' sub-directory of the add-in registry used by the application. For example, if the application is initialized with AddinManager.Initialize ("/foo/bar"), the add-ins folder would be '/foo/bar/addins'.
 
+See [[the Addin Discovery|Addin Discovery Basics]] page for more details on add-in host.
+
 #### Is it possible to specify a list of folders where to look for add-ins?
 
 Yes. In any of the default add-in folders (see previous question) you can place a file with the extension .addins, and with the contents described [[here|Add-in Discovery#wiki-add-in-folders]]. In this file you can specify other folders (relative or absolute) to be included in the search for add-ins.
+
+See [[the Addin Discovery|Addin Discovery Basics]] page for more details on add-in host.
 
 #### Does Mono.Addins scan all add-ins every time I start the application?
 
@@ -98,6 +107,8 @@ No, by default it doesn't. Add-ins are scanned the first time the application is
 When the application is started again, all required information is gathered from the database.
 
 To ensure that the database is always up-to-date when starting the application, you can add this method just after the add-in manager initialization:
+
+See [[the Lazy Loading|About Lazy Loading]] page for more details on add-in host.
 
 ```c#
 AddinManager.Registry.Update ()

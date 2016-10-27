@@ -16,35 +16,35 @@ Add-in definition:
 |Attribute|Target|Description|
 |:---------|:------|:-----------|
 |[[AddinAttribute]]|Assembly|Declares that an assembly is an add-in|
-|AddinRootAttribute|Assembly|Declares that an assembly is an add-in host|
-|AddinAuthorAttribute|Assembly|Author of an add-in|
-|AddinDependencyAttribute|Assembly|Declares an add-in dependency|
-|AddinLocalizerGettextAttribute|Assembly|Declares gettext localizer information for the add-in|
-|AddinModuleAttribute|Assembly|Declares an optional module|
+|**AddinRoot**Attribute|Assembly|Declares that an assembly is an add-in host|
+|**AddinAuthor**Attribute|Assembly|Author of an add-in|
+|**AddinDependency**Attribute|Assembly|Declares an add-in dependency|
+|**AddinLocalizerGettext**Attribute|Assembly|Declares gettext localizer information for the add-in|
+|**AddinModule**Attribute|Assembly|Declares an optional module|
 |[[ImportAddinAssemblyAttribute]]|Assembly|Declares that an assembly belongs to an add-in. Useful when an add-in is composed by several assemblies|
-|ImportAddinFileAttribute|Assembly|Declares that a file belongs to an add-in. Useful when an add-in is composed by several files|
+|I**mportAddinFile**Attribute|Assembly|Declares that a file belongs to an add-in. Useful when an add-in is composed by several files|
 
 Extension points:
 
 |Attribute|Target|Description|
 |:---------|:------|:-----------|
-|ExtensionPointAttribute|Assembly|Declares an extension point|
-|TypeExtensionPointAttribute|Class|Declares a type extension point|
+|**ExtensionPoint**Attribute|Assembly|Declares an extension point|
+|**TypeExtensionPoint**Attribute|Class|Declares a type extension point|
 
 Extensions:
 
 |Attribute|Target|Description|
 |:---------|:------|:-----------|
-|ExtensionAttribute|Class|Declares a new type extension|
-|ExtensionAttributeAttribute|Class|Declares an attribute value for a type extension (used together with ExtensionAttribute)|
+|**Extension**Attribute|Class|Declares a new type extension|
+|**Extension**AttributeAttribute|Class|Declares an attribute value for a type extension (used together with **Extension**Attribute)|
 
 Custom extension nodes:
 
 |Attribute|Target|Description|
 |:---------|:------|:-----------|
-|ExtensionNodeAttribute|Class|Can be applied to an ExtensionNode subclass to specify some node type metadata such as name or description|
-|ExtensionNodeChildAttribute|Class|Can be applied to an ExtensionNode subclass to specify child node types|
-|NodeAttributeAttribute|Several|Can be applied to a field, property, parameter or class to bind a member to an extension node attribute|
+|**ExtensionNode**Attribute|Class|Can be applied to an ExtensionNode subclass to specify some node type metadata such as name or description|
+|**ExtensionNodeChild**Attribute|Class|Can be applied to an ExtensionNode subclass to specify child node types|
+|**NodeAttribute**Attribute|Several|Can be applied to a field, property, parameter or class to bind a member to an extension node attribute|
 
 ### XML Manifest
 

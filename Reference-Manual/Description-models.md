@@ -36,7 +36,7 @@ Extensions:
 |Attribute|Target|Description|
 |:---------|:------|:-----------|
 |**Extension**Attribute|Class|Declares a new type extension|
-|**Extension**AttributeAttribute|Class|Declares an attribute value for a type extension (used together with **Extension**Attribute)|
+|**ExtensionAttribute**Attribute|Class|Declares an attribute value for a type extension (used together with **Extension**Attribute)|
 
 Custom extension nodes:
 

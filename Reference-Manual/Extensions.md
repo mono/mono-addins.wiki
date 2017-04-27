@@ -117,7 +117,7 @@ The kind of nodes that may be added to an Extension element depend on the extens
 
 Notice that the previous example extension is declared in the TextEditor add-in root. It is allowed because the extension point being extended is declared in the same root.
 
-Extension nodes may have an ID. Specifying the ID is optional but needed if the node has to be referenced by other nodes or from the host. It is recomended to use namespace-qualified node IDs, to avoid name collision.
+Extension nodes may have an ID. Specifying the ID is optional but needed if the node has to be referenced by other nodes or from the host. It is recommended to use namespace-qualified node IDs, to avoid name collision.
 
 The **insertafter** and **insertbefore** attributes can be used to specify the relative location of a node. The nodes referenced in those attributes must be defined either in the add-in root being extended, or in any add-in on which this add-in depends. Here is an example:
 

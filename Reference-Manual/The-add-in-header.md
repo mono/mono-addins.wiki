@@ -34,7 +34,7 @@ Other attributes can also be used to specify additional information about the ad
 * **[Mono.Addins.AddinAuthor]**: author of the add-in. It can be used multiple times to specify multiple authors.
  
 
-###Examples
+### Examples
 
 Here is an example of an add-in declaration using attributes:
 
@@ -54,7 +54,7 @@ Declaration of an add-in:
 [assembly:AddinAuthor ("Some Author")]
 ```
 
-###Custom properties (v0.6)
+### Custom properties (v0.6)
 
 In addition to the above attributes, the **[Mono.Addins.AddinProperty]** attribute can be used to specify arbitrary user defined property values, which can optionally be localized. For example:
 
@@ -65,7 +65,7 @@ In addition to the above attributes, the **[Mono.Addins.AddinProperty]** attribu
 
 In this example, a new property "License" is defined with the value "Some license text". This property is also defined for the locale 'ca', and will have a different value for it.
 
-###Declaration using an XML manifest
+### Declaration using an XML manifest
 
 In an XML manifest, header information is declared in the root Addin element:
 

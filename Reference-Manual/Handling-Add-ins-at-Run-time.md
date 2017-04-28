@@ -79,7 +79,7 @@ When querying an extension point, Mono.Addins provides three different ways of m
 * **Non-shared objects**: a new object is created for every query.
 * **Shared by context**: like Shared Objects, but only within a specific context.
 
-By default, **GetExtensionObjects** returns **shared objects**.. The first time an extension point is queried, the add-in engine creates an instance of the extension objects to be returned. Those instances are cached, so the next time the extension point is queried, the same set of objects is returned. The **GetExtensionObjects** method has an optional **reuseInstances** parameter which can be set to False to get a set of **non-shared objects** from the extension point. For example:
+By default, **GetExtensionObjects** returns **shared objects**. The first time an extension point is queried, the add-in engine creates an instance of the extension objects to be returned. Those instances are cached, so the next time the extension point is queried, the same set of objects is returned. The **GetExtensionObjects** method has an optional **reuseInstances** parameter which can be set to False to get a set of **non-shared objects** from the extension point. For example:
 
 ```c#
 // This first loop will create instances of each type registered in the extension point

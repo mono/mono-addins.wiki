@@ -127,7 +127,7 @@ There are two kind of extension change events:
 
 * **AddinManager.ExtensionChanged** event. This event is fired when any extension point in the add-in system changes. The event args object provides the path of the changed extension, although it does not provide information about what changed. Hosts subscribing to this event should get the new list of nodes using a query method such as AddinManager.GetExtensionNodes() and then update whatever needs to be updated.
 
-* **AddinManager.AddExtensionNodeHandler (path, hanlder)**: hosts can call this method to be subscribed to an extension change event for a specific path. The event will be fired once for every individual node change. The event arguments include the change type (Add or Remove) and the extension node added or removed.
+* **AddinManager.AddExtensionNodeHandler (path, handler)**: hosts can call this method to be subscribed to an extension change event for a specific path. The event will be fired once for every individual node change. The event arguments include the change type (Add or Remove) and the extension node added or removed.
 
 It is important to notice that when a host calls AddExtensionNodeHandler to register a handler, **the handler will be called once for all nodes currently existing in the provided path**. This behavior allows writing code like this:
 

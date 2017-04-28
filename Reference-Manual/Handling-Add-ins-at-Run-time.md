@@ -73,7 +73,7 @@ foreach (ICommand cmd in AddinManager.GetExtensionObjects (typeof(ICommand)))
 
 ### Extension Object Lifetime
 
-When querying and extension point, Mono.Addins provides three different ways of managing the creation of extension objects:
+When querying an extension point, Mono.Addins provides three different ways of managing the creation of extension objects:
 
 * **Shared objects**: objects are created only once and shared in all queries. This is the default mode.
 * **Non-shared objects**: a new object is created for every query.

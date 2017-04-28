@@ -85,7 +85,7 @@ public class FileTemplateNode: ExtensionNode
 }
 ```
 
-ExtensionNode subclasses can also override the virtual method **Read (NodeElement elem)** to take control on the process of loading a ExtensionNode instance out of an extension node. If the Read method is overriden (and if it doesn't call the base class) [NodeAttribute] attributes will be ignored.
+ExtensionNode subclasses can also override the virtual method **Read (NodeElement elem)** to take control on the process of loading a ExtensionNode instance out of an extension node. If the Read method is overridden (and if it doesn't call the base class) [NodeAttribute] attributes will be ignored.
 
 ```c#
 [NodeAttribute ("resource-name", true)]

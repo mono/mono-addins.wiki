@@ -22,5 +22,6 @@
 * [[Handling Add-ins at Run-time]]
 * [[Add-in Discovery]]
 
-**[[FAQ]]**  
+**[[FAQ]]**
+
 **[[Projects using Mono.Addins]]**  

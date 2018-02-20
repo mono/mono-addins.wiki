@@ -1,4 +1,7 @@
+**[[Home]]**
+
 **[[Architecture Overview]]**  
+
 **[[Programming Guide]]**
 * [[Extension Points and Extensions]]
 * [[Querying Extension Points]]

@@ -9,6 +9,7 @@
 * [[Data-only Extension Points]]
 * [[Data Files and Resources]]
 * [[About Lazy Loading]]
+* [[Thread Safety]]
 * [[The Add-in Registry]]
 * [[Addin Discovery|Addin Discovery Basics]]
 * [[Creating and Managing Add-in Packages]]
